@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohammed Eddarif</h1>
 <h3 align="center">Full Stack Engineer | Java · Spring Boot · Angular</h3>
 
-- **DocCerts** · I work part-time on a document certification platform. I shipped a permission-aware RAG assistant with Spring AI and pgvector, added evaluation tests and deployed it on Oracle Cloud. I also led the Angular 12 to 21 migration.
+- **DocCerts** · I work part-time on a document certification platform. I built a multilingual RAG assistant with Spring AI and pgvector and deployed it on Oracle Cloud. It searches documentation and the company website. For account questions, it calls the DocCerts API, which enforces role and organization permissions. I wrote automated tests for answer quality and access control. I also led the Angular 12 to 21 migration.
 - **Projects** · I designed the architecture and built the Spring Boot backend for Tripycco, a travel marketplace piloted with two Moroccan agencies. I built Raaqib, a multi-tenant inventory MVP. Both projects are paused.
 - **Integrations** · REST APIs, role-based access control, database performance and workflow automation with Pabbly Connect and Asana.
 - **Certification** · Oracle Certified Professional, Java SE 17 Developer.
