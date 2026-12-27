@@ -5,7 +5,7 @@
 - **Projects** · I designed the architecture and built the Spring Boot backend for Tripycco, a travel marketplace piloted with two Moroccan agencies. I built Raaqib, a multi-tenant inventory MVP. Both projects are paused.
 - **Integrations** · REST APIs, role-based access control, database performance and workflow automation with Pabbly Connect and Asana.
 - **Certification** · Oracle Certified Professional, Java SE 17 Developer.
-- **Availability** · Based in Morocco. Open to full-time engineering roles and contract work.
+- **Availability** · Based in Morocco. Open to full-time engineering roles and contract work, remote worldwide or with relocation. English, French and Arabic.
 - 📫 **Reach me:** mohammed.eddarif.dev@gmail.com · [mohammed-eddarif.com](https://www.mohammed-eddarif.com/)
 
 ---
